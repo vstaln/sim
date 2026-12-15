@@ -390,6 +390,7 @@ export const GENERATED_SCHEMA_TABLES = {
     'isActive',
     'failedCount',
     'lastFailedAt',
+    'disabledReason',
     'archivedAt',
     'createdAt',
     'updatedAt',
